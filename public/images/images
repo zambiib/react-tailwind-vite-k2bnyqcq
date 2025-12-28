@@ -1,0 +1,76 @@
+import React from "react";
+
+// Liste des images (dans /public/images/)
+const images = {
+  burgers: "/images/burgers-board.jpg",
+  tacos: "/images/tacos-board.jpg",
+  sandwich: "/images/sandwich-naan.jpg",
+  chicken: "/images/chicken-family.jpg",
+  boxFrites: "/images/box-frites.jpg",
+  maxi: "/images/maxi-special.jpg",
+  texmex: "/images/texmex-board.jpg",
+};
+
+export default function App() {
+  return (
+    <div className="bg-gray-900 text-white min-h-screen">
+      {/* Header */}
+      <header className="text-center py-6 bg-amber-600 shadow-lg">
+        <h1 className="text-4xl font-bold">🍔 King Street Food "La Passerelle"</h1>
+        <p className="text-lg">Vitrolles - Commande sur place, téléphone, Uber Eats & Deliveroo</p>
+      </header>
+
+      {/* Navigation */}
+      <nav className="flex justify-center space-x-6 py-4 bg-gray-800">
+        <a href="#burgers" className="hover:text-amber-400">Burgers</a>
+        <a href="#sandwiches" className="hover:text-amber-400">Sandwichs & Naans</a>
+        <a href="#tacos" className="hover:text-amber-400">Tacos & Bowls</a>
+        <a href="#chicken" className="hover:text-amber-400">Chicken & Tex Mex</a>
+        <a href="#contact" className="hover:text-amber-400">Contact</a>
+      </nav>
+
+      {/* Sections */}
+      <main className="px-6 py-10 space-y-16">
+
+        {/* Burgers */}
+        <section id="burgers" className="text-center">
+          <h2 className="text-3xl font-bold mb-4">🍔 Nos Burgers</h2>
+          <img src={images.burgers} alt="Burgers" className="mx-auto rounded-lg shadow-lg" />
+        </section>
+
+        {/* Sandwichs */}
+        <section id="sandwiches" className="text-center">
+          <h2 className="text-3xl font-bold mb-4">🥪 Sandwichs & Naans</h2>
+          <img src={images.sandwich} alt="Sandwichs et Naans" className="mx-auto rounded-lg shadow-lg" />
+        </section>
+
+        {/* Tacos */}
+        <section id="tacos" className="text-center">
+          <h2 className="text-3xl font-bold mb-4">🌮 Tacos & Bowls</h2>
+          <img src={images.tacos} alt="Tacos et Bowls" className="mx-auto rounded-lg shadow-lg" />
+        </section>
+
+        {/* Chicken */}
+        <section id="chicken" className="text-center">
+          <h2 className="text-3xl font-bold mb-4">🍗 Chicken & Buckets</h2>
+          <img src={images.chicken} alt="Chicken Buckets" className="mx-auto rounded-lg shadow-lg" />
+          <img src={images.boxFrites} alt="Box Frites" className="mx-auto rounded-lg shadow-lg mt-6" />
+          <img src={images.maxi} alt="Maxi Menu" className="mx-auto rounded-lg shadow-lg mt-6" />
+          <img src={images.texmex} alt="Tex Mex" className="mx-auto rounded-lg shadow-lg mt-6" />
+        </section>
+
+      </main>
+
+      {/* Footer */}
+      <footer id="contact" className="bg-gray-800 text-center py-6 mt-10">
+        <p className="text-lg">📍 Route Nationale 113, 13127 Vitrolles</p>
+        <p className="text-lg">📞 04 42 81 00 58</p>
+        <div className="flex justify-center space-x-6 mt-4">
+          <a href="https://www.ubereats.com/fr/store/king-street-food-la-passerelle/NQlZMzZ-SCiM2mRZ8d7Q5g" target="_blank" className="bg-green-500 px-4 py-2 rounded-lg">Uber Eats</a>
+          <a href="https://deliveroo.fr/fr/menu/marseille/marignane-vitrolles-vitrolles/snack-la-passerelle" target="_blank" className="bg-blue-500 px-4 py-2 rounded-lg">Deliveroo</a>
+        </div>
+        <p className="mt-6 text-sm text-gray-400">© 2025 King Street Food "La Passerelle"</p>
+      </footer>
+    </div>
+  );
+}
